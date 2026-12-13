@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.h b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.h
+﻿diff --git a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.h b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.h
 index da29cea..1dabc0a 100644
---- a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.h
-+++ b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.h
+--- a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.h
++++ b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.h
 @@ -45,7 +45,7 @@ public:
  
  	bool calc;

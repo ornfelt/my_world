@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.cpp b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.cpp
+﻿diff --git a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.cpp b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.cpp
 index e6a2164..2511522 100644
---- a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.cpp
-+++ b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.cpp
+--- a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/bone.cpp
++++ b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/bone.cpp
 @@ -30,7 +30,7 @@ void PrintMatrix(Matrix& ma)
  
  }

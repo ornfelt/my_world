@@ -9,8 +9,8 @@ param (
 $codeRootDir = [System.Environment]::GetEnvironmentVariable("code_root_dir")
 
 # Define source and target directories
-$targetDir = Join-Path -Path $codeRootDir -ChildPath "Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer"
-$sourceDir = Join-Path -Path $codeRootDir -ChildPath "Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer"
+$targetDir = Join-Path -Path $codeRootDir -ChildPath "dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer"
+$sourceDir = Join-Path -Path $codeRootDir -ChildPath "dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer"
 $outputDir = Join-Path -Path (Get-Location) -ChildPath "wow_3d_diffs"
 
 # Create the output directory if it doesn't exist

@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/animated.h b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/animated.h
+﻿diff --git a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/animated.h b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/animated.h
 index 6564977..8e2230a 100644
---- a/C:/Users/jonas/Code2/Wow/tools/my_world/c++/wubaolin2009_Wow-3D-viewer/animated.h
-+++ b/C:/Users/jonas/Code2/Wow/tools/my_world/testing/wubaolin2009_Wow-3D-viewer/animated.h
+--- a/C:/Users/jonas/dev/wow/my_world/c++/wubaolin2009_Wow-3D-viewer/animated.h
++++ b/C:/Users/jonas/dev/wow/my_world/testing/wubaolin2009_Wow-3D-viewer/animated.h
 @@ -379,9 +379,9 @@ public:
  
  	Vec3D tval, rval, sval;
